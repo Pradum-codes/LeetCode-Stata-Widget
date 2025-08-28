@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Heatmap colors for LeetCode widget -->
+    <color name="no_activity">#ECEFF1</color> <!-- very light grey -->
+    <color name="activity_level_1">#C6E48B</color>
+    <color name="activity_level_2">#7BC96F</color>
+    <color name="activity_level_3">#239A3B</color>
+    <color name="activity_level_4">#196127</color>
+    <color name="activity_level_5">#0F3D17</color> <!-- darkest -->
+
+    <!-- Colors required by theme -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
